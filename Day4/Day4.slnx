@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="assignment/assignment.csproj" Id="7b6c720c-c458-4eea-ae88-049481537e1d" />
   <Project Path="Collections/Collections.csproj" />
   <Project Path="EventAndDelegate/EventAndDelegate.csproj" />
   <Project Path="Generic/Generic.csproj" />
