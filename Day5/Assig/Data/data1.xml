@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfAnyType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <anyType xsi:type="Emp">
+    <id>101</id>
+    <ename>Tej</ename>
+  </anyType>
+  <anyType xsi:type="Emp">
+    <id>102</id>
+    <ename>Sneha</ename>
+  </anyType>
+  <anyType xsi:type="Emp">
+    <id>103</id>
+    <ename>adii</ename>
+  </anyType>
+  <anyType xsi:type="Emp">
+    <id>104</id>
+    <ename>shubham</ename>
+  </anyType>
+  <anyType xsi:type="Book">
+    <id>105</id>
+    <bname>riya</bname>
+  </anyType>
+  <anyType xsi:type="Book">
+    <id>106</id>
+    <bname>pojo</bname>
+  </anyType>
+</ArrayOfAnyType>

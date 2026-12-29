@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Assig/Assig.csproj" />
+  <Project Path="BinarySerialization/BinarySerialization.csproj" />
+  <Project Path="CMath/CMath.csproj" />
+  <Project Path="FileIO/FileIO.csproj" />
+  <Project Path="GenericCollections/GenericCollections.csproj" />
+  <Project Path="GenericDelegate/GenericDelegate.csproj" />
+  <Project Path="JsonSerialization/JsonSerialization.csproj" />
+  <Project Path="Refelection/Refelection.csproj" />
+  <Project Path="Typesofargs/Typesofargs.csproj" />
+  <Project Path="XMLSerialization/XMLSerialization.csproj" />
+</Solution>
