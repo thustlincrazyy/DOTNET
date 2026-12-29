@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="01Demo_Standard_Dotnet_Template/01Demo_Standard_Dotnet_Template.csproj" Id="776e6665-0296-4586-a598-66e5c82f31b0" />
+  <Project Path="02Demo_Core_Dotnet_Template/02Demo_Core_Dotnet_Template.csproj" Id="cad81034-3c21-4793-84e8-9068fc9c2886" />
+  <Project Path="03Demo_OOP_Inheriitance/03Demo_OOP_Inheriitance.csproj" Id="b1dcbfc4-3d0e-43f8-80cf-d42c69934ae8" />
+</Solution>

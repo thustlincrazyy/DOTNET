@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Collections/Collections.csproj" />
+  <Project Path="EventAndDelegate/EventAndDelegate.csproj" />
+  <Project Path="Generic/Generic.csproj" />
+  <Project Path="MulticastDelegate/MulticastDelegate.csproj" />
+  <Project Path="ObserverPattern/ObserverPattern.csproj" />
+</Solution>

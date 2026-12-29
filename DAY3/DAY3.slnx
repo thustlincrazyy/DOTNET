@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="01_Demo_Delegates/01_Demo_Delegates.csproj" />
+  <Project Path="03_Demo_Notepad/03_Demo_Notepad.csproj" Id="51001d25-6d2f-469d-b34b-aedab4b77a85" />
+  <Project Path="AccessSpecifiers1/AccessSpecifiers1.csproj" Id="66fdd0dd-e55a-40e7-ab70-480379da1055" />
+  <Project Path="AcessSpecifiers2/AcessSpecifiers2.csproj" Id="080acb81-63e3-4ecd-93b5-fdc579a583f3" />
+  <Project Path="Logger/Logger.csproj" Id="171fd697-7457-4943-9bfb-847903f55dc6" />
+  <Project Path="MathInterface/MathInterface.csproj" Id="104b4ece-56cb-42f2-8d30-a28a9d456532" />
+  <Project Path="Property/Property.csproj" Id="638ab10c-dbcd-444a-a412-feb0539e1d60" />
+  <Project Path="Sealed/Sealed.csproj" Id="8122ae80-fb83-4a7c-85d2-1d78641ed703" />
+  <Project Path="WinFormsApp1/WinFormsApp1.csproj" Id="6f77c663-1941-4bd5-b1c9-ee5da44c91fe" />
+</Solution>
