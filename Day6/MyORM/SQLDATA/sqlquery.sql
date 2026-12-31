@@ -1,0 +1,1 @@
+CREATE TABLE Book(Id int,Title varchar(50),Author varchar(50))

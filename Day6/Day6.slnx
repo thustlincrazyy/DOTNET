@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="Book/BookLib.csproj" />
+  <Project Path="C#-AutoProperties/C#-AutoProperties.csproj" />
+  <Project Path="C#-Implicit(Var)/C#-Implicit(Var).csproj" />
+  <Project Path="C#-NullableTypes/C#-NullableTypes.csproj" />
+  <Project Path="C#-ObjectInitializer/C#-ObjectInitializer.csproj" />
+  <Project Path="C#-PartialClasses/C#-PartialClasses.csproj" />
+  <Project Path="CMath/CMath.csproj" />
+  <Project Path="CollectionInitializer/C#-CollectionInitializer.csproj" />
+  <Project Path="CompanyAtrributeLib/CompanyAttributeLib.csproj" />
+  <Project Path="CustomAttributeDemo/CustomAttributeDemo.csproj" />
+  <Project Path="EmpLib/EmpLib.csproj" />
+  <Project Path="MyORM/MyORM.csproj" />
+  <Project Path="Reflection/Reflection.csproj" />
+  <Project Path="TableAttribute/TableAttributeLib.csproj" />
+</Solution>
