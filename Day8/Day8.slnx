@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Connected&amp;Layer/Connected&amp;Layer.csproj" />
+  <Project Path="ConnectedArchitecture/ConnectedArchitecture.csproj" />
+  <Project Path="Disconnected/DisconnectedArchitecture.csproj" />
+</Solution>
