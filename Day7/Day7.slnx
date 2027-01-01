@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="C#-ActionDelegate/C#-ActionDelegate.csproj" />
+  <Project Path="C#-AnonymousMethod&amp;Delegate/C#-AnonymousMethod&amp;Delegate.csproj" />
+  <Project Path="C#-AnonymousType/C#-AnonymousType.csproj" />
+  <Project Path="C#-CustomCollection&amp;Iterator/C#-CustomCollection&amp;Iterator.csproj" />
+  <Project Path="C#-FuncDelegate/C#-FuncDelegate.csproj" />
+  <Project Path="C#-PredicateDelegate/C#-PredicateDelegate.csproj" />
+  <Project Path="ExtensionMethods/C#-ExtensionMethods.csproj" />
+  <Project Path="FilteredEmp/FilteredEmp.csproj" />
+  <Project Path="GC/GC.csproj" Id="6f6a6341-3d68-4a73-9cd4-899a0cd0efc1" />
+  <Project Path="LINQ/LINQ.csproj" Id="ce326106-1144-4144-b43c-c5747c38b5a0" />
+  <Project Path="MySelect&amp;Where/MySelect&amp;Where.csproj" />
+  <Project Path="Where&amp;Select/Where&amp;Select.csproj" />
+</Solution>
